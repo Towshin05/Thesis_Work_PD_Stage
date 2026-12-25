@@ -89,7 +89,7 @@ This repository contains **no PPMI data**. Researchers can apply for access thro
 
 ## Authors
 
-Towshin Hossain Tushia and Sharmistha Chanda Tistaa<br>
+Towshin Hossain Tushi<br>
 Chittagong University of Engineering and Technology (CUET), Bangladesh
 
 Contact: u2004086@student.cuet.ac.bd
